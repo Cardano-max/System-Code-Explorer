@@ -1,5 +1,7 @@
 # System Code Explorer
 
+https://github.com/user-attachments/assets/473d40af-1fe4-4c3f-91af-8373e25b1ede
+
 A TreeSitter-style system explorer for Python codebases.
 
 ### Features
